@@ -36963,6 +36963,20 @@
       "android"
     ]
   },
+  "settings.audio.preferFfmpeg": "Prefer FFmpeg audio",
+  "@settings.audio.preferFfmpeg": {
+    "description": "Android TV Settings > Playback > Advanced: switch that makes Silo decode Dolby, DTS and ALAC audio with its bundled FFmpeg decoder instead of the device's hardware audio decoder, on routes that cannot send the bitstream to a receiver. Off by default. FFmpeg is a product name.",
+    "x-platforms": [
+      "android"
+    ]
+  },
+  "settings.audio.preferFfmpegCaption": "Decode Dolby, DTS and ALAC audio in software instead of with the device decoder. Can fix audio/video drift on devices whose hardware audio decoders lag. HDMI bitstream passthrough is kept. Applies to the next playback.",
+  "@settings.audio.preferFfmpegCaption": {
+    "description": "Android TV Settings > Playback > Advanced: help text under the Prefer FFmpeg audio switch. FFmpeg, HDMI and Dolby are product or setting names.",
+    "x-platforms": [
+      "android"
+    ]
+  },
   "settings.blurb.diagnostics": "Review and send diagnostics to this Silo server.",
   "@settings.blurb.diagnostics": {
     "description": "One-line summary under the Diagnostics pane's heading in Settings, describing what the pane holds. Shown on Android TV and Apple TV.",
